@@ -2,7 +2,7 @@
 ![image](https://user-images.githubusercontent.com/60476921/229382717-9966b2c4-1fd3-4960-9b50-34b694191671.png)
 
 ## Diagrama de Classes de interação
-![image](https://user-images.githubusercontent.com/60476921/229382768-2b2842fe-1b4c-4646-904c-5fba8276ee13.png)
+![image](https://user-images.githubusercontent.com/60476921/229383123-2d5a7950-47d3-46d5-be3d-2988c09875d5.png)
 
 ## Diagrama de Seqüência – Inserir dinheiro
 ![image](https://user-images.githubusercontent.com/60476921/229382783-cd77fd61-4ce2-489a-afbe-4c0bcc744ca7.png)
